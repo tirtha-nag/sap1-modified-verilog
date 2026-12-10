@@ -83,7 +83,7 @@ Completed: floorplan, power rings and stripes, standard-cell placement, pre-CTS 
 
 - **Not completed:** clock tree synthesis, final signal routing, and sign-off. A connectivity check on the routing attempt reported open and dangling nets, and the floorplan had a site/row error (IMPSP-365). This repo does not claim a routed, DRC-clean layout. The "Routed" label in the Innovus status bar of the screenshots refers to the power routing.
 - The simulation is directed, not self-checking, and covers one program.
-- Hold timing was not reported for this design.
+- The pre-CTS hold report analysed 0 paths, so no hold result is claimed for this design.
 
 ## How to run
 
