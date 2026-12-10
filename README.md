@@ -34,7 +34,7 @@ An 8-bit SAP-1 style computer written structurally in Verilog from gate primitiv
 
 ### ALU shifter concept
 
-![ALU shift-mux sketch](docs/alu_mux_approach.jpg)
+![ALU shift-mux sketch](docs/ALU%20mux%20approach.jpg)
 
 Initial sketch of the mux-based shifter: the first mux (S2) selects the shift direction and the second (S1) selects between the adder output and the shifted value. In the final RTL the shift acts directly on the accumulator value, not on the adder output, so ADD and SUB are unchanged. The shift instructions finish in four timing states (T1-T4).
 
